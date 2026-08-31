@@ -1,125 +1,115 @@
 <div align="center">
 
-![Islam Ebeid — Tech Entrepreneur and Software Engineer](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:1E3A8A,100:2563EB&text=Islam%20Ebeid&fontColor=F8FAFC&fontSize=52&fontAlignY=38&desc=Tech%20Entrepreneur%20%E2%80%A2%20Software%20%26%20Systems%20Engineer&descAlignY=60&descSize=17&animation=fadeIn)
+<!-- 1. Header Banner: Animated & Elegant -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=220&section=header&text=Islam%20Ebeid&fontSize=65&fontColor=60A5FA&animation=twinkling&stroke=60A5FA&strokeWidth=1" width="100%" alt="Islam Ebeid Header" />
 
-### I architect, design, and build digital products that turn ambitious ideas into scalable systems.
+<br/>
 
-[![Website](https://img.shields.io/badge/Website-islamebeid.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://islamebeid.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Islam_Ebeid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://eg.linkedin.com/in/islamebeidofficial)
-[![Email](https://img.shields.io/badge/Email-Let's_Talk-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@islamebeid.com)
-[![Google Developer](https://img.shields.io/badge/Google_Developer-Profile-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://g.dev/islamebeid)
+<!-- 2. Headline & Core Specializations -->
+### ⚡ Senior Systems Architect | AI Engineering Lead | Tech Entrepreneur
 
-</div>
+**Crafting Scalable AI Agents • Enterprise Full-Stack Systems • Product Design • Digital Transformation**
 
-## About Me
+*July 2010 – Present: over 15 years of turning complex problems into elegant engineering solutions.*
 
-I'm **Islam Ebeid**, a Cairo-based tech entrepreneur, software and systems engineer, and digital-media entrepreneur working across technology and digital platforms since **July 2010**.
+<br/>
 
-My work connects **software engineering, product strategy, UI/UX, AI, automation, and business transformation**. I focus on the real problem first, then choose the leanest architecture and technology stack that can ship quickly, stay secure, and scale responsibly.
+<!-- 3. Primary Action Buttons -->
+<a href="https://islamebeid.com">
+  <img src="https://img.shields.io/badge/🌐_Visit_islamebeid.com-2563EB?style=for-the-badge&logoColor=white" alt="Website" />
+</a>
+<a href="mailto:info@islamebeid.com">
+  <img src="https://img.shields.io/badge/✉️_Email_Let's_Talk-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://eg.linkedin.com/in/islamebeidofficial">
+  <img src="https://img.shields.io/badge/💼_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
-- **Product & engineering:** Full-stack platforms, SaaS, CRM, dashboards, APIs, and cloud systems.
-- **Mobile:** Native and cross-platform experiences for Android, iOS, and the web.
-- **AI & automation:** LLM workflows, AI agents, RAG, vector search, chatbots, and operational automation.
-- **Design:** Accessible UI/UX, design systems, responsive interfaces, and interactive 3D experiences.
-- **Strategy:** Product discovery, technical audits, digital transformation, and fractional CTO support.
+<br/>
+<br/>
 
-## Technology Toolbox
-
-<div align="center">
-
-### Frontend & Experience
-
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
-![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Three.js](https://img.shields.io/badge/Three.js-0F172A?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF)
-![Figma](https://img.shields.io/badge/Figma-0F172A?style=for-the-badge&logo=figma&logoColor=F24E1E)
-
-### Backend, Data & Cloud
-
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
-![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=for-the-badge&logo=laravel&logoColor=FF2D20)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=FF4438)
-![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0F172A?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
-
-### Mobile, AI & Automation
-
-![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=02569B)
-![React Native](https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Swift](https://img.shields.io/badge/Swift-0F172A?style=for-the-badge&logo=swift&logoColor=F05138)
-![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![OpenAI](https://img.shields.io/badge/OpenAI-0F172A?style=for-the-badge&logo=openai&logoColor=FFFFFF)
-![Claude](https://img.shields.io/badge/Claude-0F172A?style=for-the-badge&logo=anthropic&logoColor=D97757)
-![LangChain](https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+<!-- 4. Profile Views Counter -->
+<img src="https://komarev.com/ghpvc/?username=islamebeidbm&color=2563eb&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
-## Featured Work — Platforms & Ventures
+---
 
-### [Onliner](https://onliner.agency)
+## 📌 Executive Profile
 
-Digital products, creative technology, AI solutions, and business transformation services.
+I am **Islam Ebeid**, a Cairo-based Tech Entrepreneur and Systems Engineer. I specialize in bridging the gap between business strategy and robust technical implementation. My expertise focuses on designing **agentic AI workflows, high-throughput software architectures, resilient cloud infrastructures, and user-centric digital experiences.** I build systems that are secure by design, ship fast, and scale responsibly.
 
-### [Onliner Chatbot](https://onlinr.me)
+---
 
-Conversational experiences and automation designed to connect businesses with their audiences.
-
-### [Mzazik](https://mzazik.com)
-
-Music production and distribution, artist services, media, metadata, rights, and royalty operations.
-
-### [Media Red Line](https://mediaredline.com)
-
-Creative, digital-media, branding, marketing, and technology-led experiences.
-
-> Public case studies and source repositories will be linked here as they are released.
-
-## GitHub Activity
+## 🛠️ Unified Technology Stack
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=islamebeidbm&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=60A5FA&amp;text_color=E2E8F0&amp;icon_color=3B82F6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=islamebeidbm&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=1D4ED8&amp;text_color=334155&amp;icon_color=2563EB" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=islamebeidbm&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=1D4ED8&amp;text_color=334155&amp;icon_color=2563EB" alt="Islam Ebeid's GitHub statistics" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=islamebeidbm&amp;hide_border=true&amp;background=00000000&amp;ring=3B82F6&amp;fire=60A5FA&amp;currStreakLabel=60A5FA&amp;sideLabels=E2E8F0&amp;dates=94A3B8&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=islamebeidbm&amp;hide_border=true&amp;background=00000000&amp;ring=2563EB&amp;fire=1D4ED8&amp;currStreakLabel=1D4ED8&amp;sideLabels=334155&amp;dates=64748B&amp;currStreakNum=0F172A&amp;sideNums=0F172A" />
-  <img height="180" src="https://streak-stats.demolab.com?user=islamebeidbm&amp;hide_border=true&amp;background=00000000&amp;ring=2563EB&amp;fire=1D4ED8&amp;currStreakLabel=1D4ED8&amp;sideLabels=334155&amp;dates=64748B&amp;currStreakNum=0F172A&amp;sideNums=0F172A" alt="Islam Ebeid's GitHub contribution streak" />
-</picture>
+| Domain | core Technologies & Tools |
+| :--- | :--- |
+| **AI & Automation** | ![](https://img.shields.io/badge/OpenAI-0F172A?style=flat-square&logo=openai&logoColor=FFFFFF) ![](https://img.shields.io/badge/Claude-0F172A?style=flat-square&logo=anthropic&logoColor=D97757) ![](https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=langchain&logoColor=1C3C3C) |
+| **Frontend & UX** | ![](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) ![](https://img.shields.io/badge/TailwindCSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=F24E1E) |
+| **Backend & Data** | ![](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1) ![](https://img.shields.io/badge/Redis-0F172A?style=flat-square&logo=redis&logoColor=FF4438) |
+| **Mobile & DevOps**| ![](https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=02569B) ![](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) ![](https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=F38020) ![](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=FFFFFF) |
 
 </div>
 
-## How I Build
+---
 
-```text
-Discover the real problem -> Design the leanest solution -> Ship a focused MVP
-          -> Measure what matters -> Scale only where evidence demands it
-```
-
-I combine **Vibe Coding and Agentic Development** with architecture reviews, security checks, accessibility, testing, observability, and maintainable delivery practices.
-
-## Let's Create Something Useful
-
-If you're building a digital product, AI-enabled workflow, scalable platform, or media-tech system, let's turn the idea into a clear roadmap and an executable product.
+## 🚀 Featured Ventures & Platforms
 
 <div align="center">
 
-[![Start a Conversation](https://img.shields.io/badge/Start_a_Conversation-info%40islamebeid.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@islamebeid.com)
+| Platform | Role & Focus | Impact |
+| :--- | :--- | :--- |
+| **[Onliner](https://onliner.agency)** | *Founder & AI Architect* | Digital transformation, enterprise AI solutions, and full-stack product engineering. |
+| **[Onliner Chatbot](https://onlinr.me)**| *Lead Engineer* | Designing intelligent, high-throughput conversational AI agents for automated workflows. |
+| **[Mzazik](https://mzazik.com)** | *Systems Architect* | Music distribution platforms, media metadata, and royalty automation systems. |
+| **[Media Red Line](https://mediaredline.com)** | *Technical Lead* | Tech-driven media production, branding platforms, and interactive digital experiences. |
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F172A,45:1E3A8A,100:2563EB)
+</div>
+
+---
+
+## 📊 GitHub Performance Insights
+
+<div align="center">
+
+<table border="0">
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=islamebeidbm&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E2E8F0&icon_color=3B82F6&border_radius=10" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=islamebeidbm&show_icons=true&include_all_commits=true&hide_border=true&bg_color=FFFFFF&title_color=1D4ED8&text_color=334155&icon_color=2563EB&border_radius=10" />
+        <img height="180" src="https://github-readme-stats.vercel.app/api?username=islamebeidbm&show_icons=true&include_all_commits=true&hide_border=true&border_radius=10" alt="Islam Ebeid GitHub Stats" />
+      </picture>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=islamebeidbm&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&border_radius=10" />
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=islamebeidbm&hide_border=true&background=FFFFFF&ring=2563EB&fire=1D4ED8&currStreakLabel=1D4ED8&sideLabels=334155&dates=64748B&currStreakNum=0F172A&sideNums=0F172A&border_radius=10" />
+        <img height="180" src="https://streak-stats.demolab.com?user=islamebeidbm&hide_border=true&border_radius=10" alt="Islam Ebeid GitHub Streak" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## 🧬 Core Methodology
+
+Integrating **AI-Agentic Workflows** with standard-driven **Systems Engineering**:
+
+`1. Deep Problem Discovery` ──► `2. Resilient System Design (MVP)` ──► `3. Agentic & Automated Building` ──► `4. Rigorous Security & QA` ──► `5. Responsible Scaling`
+
+---
+
+<div align="center">
+
+### 🌐 Let's Create Sustainable Digital Ecosystems
+
+[![Get In Touch](https://img.shields.io/badge/📩_Get_In_Touch_via_Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@islamebeid.com)
 
 </div>
